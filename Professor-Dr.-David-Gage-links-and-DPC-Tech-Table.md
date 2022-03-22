@@ -8,7 +8,9 @@ https://docs.google.com/document/d/1kJ6Jdgawpi6-gy6J5jKe__NUHrmViEtecZ2mYzvAbYc
 
 ---
 
-Professor Dr. David Gage indicates "Repos in our life":
+Professor Dr. David Gage Tech Table and "Repos in our life":
+
+https://github.com/davidbhon/CMSgovTech/blob/main/dpc-tech-list.pdf
 
 https://github.com/CMSgov/beneficiary-fhir-data (this one isn't "ours" but it's most definitely in our life)
 
