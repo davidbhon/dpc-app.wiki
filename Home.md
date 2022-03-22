@@ -24,7 +24,21 @@ https://github.com/CMSgov/dpc-app
 
 ---
 
+Other sites of interest: 
+
+https://sandbox.bluebutton.cms.gov/
+
+---
+
 First Sprint of March 2022 gdoc: TBD find Tianna's gdoc
+
+---
+
+Tools (se Professor Dr. Gage 3 page table PDF) 
+
+https://www.jenkins.io/download/
+
+
 
 ---
 
