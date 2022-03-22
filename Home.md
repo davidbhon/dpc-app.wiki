@@ -24,4 +24,10 @@ https://github.com/CMSgov/dpc-app
 
 ---
 
-First Sprint of March 2022 gdoc: 
+First Sprint of March 2022 gdoc: TBD find Tianna's gdoc
+
+---
+
+Local development sandbox using containers -- https://faun.pub/how-to-install-simultaneously-docker-and-podman-on-rhel-8-centos-8-cb67412f321e
+
+Using KVM -- https://github.com/davidbhon/KVMscripts.git
