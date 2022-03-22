@@ -2,6 +2,14 @@ Welcome to the davidbhon fork of CMSgov/dpc-app wiki!
 
 Also for all NOOBs, here is the March 2022 Onboarding Guide: https://docs.google.com/document/d/1tsqD7CK0sgCfWD8fIn4hGyDNMWsaDGOvKLy8a2yk_IY
 
+---
+
+First Sprint of March 2022, Tianna's gdoc ... Entitled "BCDA/DPC Software Implementation Philosophy"
+
+https://docs.google.com/document/d/1sJEjvKLlpwNFHeQL1g_fKJzNvhheZCexL2osaBrYQR4
+
+---
+
 Professor Dr. David Gage indicates "Repos in our life":
 
 https://github.com/CMSgov/beneficiary-fhir-data (this one isn't "ours" but it's most definitely in our life)
@@ -30,17 +38,9 @@ https://sandbox.bluebutton.cms.gov/
 
 ---
 
-First Sprint of March 2022, Tianna's gdoc ... Entitled "BCDA/DPC Software Implementation Philosophy"
+Tools -- see Professor Dr. Gage 3 page table PDF ...
 
-https://docs.google.com/document/d/1sJEjvKLlpwNFHeQL1g_fKJzNvhheZCexL2osaBrYQR4
-
----
-
-Tools (se Professor Dr. Gage 3 page table PDF) 
-
-https://www.jenkins.io/download/
-
-
+Would be nice to try AWS Step Functions.
 
 ---
 
