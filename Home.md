@@ -30,7 +30,9 @@ https://sandbox.bluebutton.cms.gov/
 
 ---
 
-First Sprint of March 2022 gdoc: TBD find Tianna's gdoc
+First Sprint of March 2022, Tianna's gdoc ... Entitled "BCDA/DPC Software Implementation Philosophy"
+
+https://docs.google.com/document/d/1sJEjvKLlpwNFHeQL1g_fKJzNvhheZCexL2osaBrYQR4
 
 ---
 
