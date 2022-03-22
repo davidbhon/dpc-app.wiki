@@ -20,6 +20,9 @@ Tools -- see Professor Dr. Gage 3 page table PDF ...
 
 Would be nice to try AWS Step Functions.
 
+
+https://github.com/davidbhon/CMSgovTech/blob/main/dpc-tech-list.pdf
+
 ---
 
 Local development sandbox using containers -- https://faun.pub/how-to-install-simultaneously-docker-and-podman-on-rhel-8-centos-8-cb67412f321e
